@@ -1,0 +1,112 @@
+.banner {
+    display: flex;
+    justify-content: center;
+
+}
+
+.wrapper__banner {}
+
+.banner__content {
+    display: flex;
+    min-width: 1920px;
+    background: linear-gradient(1.32deg, #E0C340 0.13%, #DFC23E 3.97%, #E1C441 7.2%, #E3C743 10.13%, #E4C542 12.98%, #E6C744 15.99%, #E7C845 19.52%, #E5C643 23.96%, #E6C945 30.43%, #E3C743 36.49%, #E9CA48 42.49%, #EDCE49 49.35%, #F0D44C 55.42%, #F4D84F 61.43%, #F6DA52 65.74%, #F7DB53 72.23%, #F9DD55 77.43%, #F9DF56 83.84%, #FAE157 91.52%, #F9DF56 97.87%);
+
+
+}
+
+
+.banner__text {
+    /* display: flex;
+    flex-direction: column; */
+    margin-left: 53px;
+}
+
+.banner__title {
+    /* z-index: 1; */
+    max-width: 616px;
+    font-weight: 900;
+    font-size: 111.608px;
+    line-height: 137px;
+    padding-top: 128px;
+    margin-bottom: 33px;
+    margin-left: 53px;
+    color: #000000;
+
+}
+
+.description {
+
+    width: 643.09px;
+    margin-bottom: 38px;
+    margin-left: 53px;
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 36.0402px;
+    line-height: 52px;
+    letter-spacing: -0.02em;
+
+    color: #231300;
+}
+
+.desc {
+
+    font-weight: 700;
+    font-size: 36.0402px;
+    line-height: 52px;
+    letter-spacing: 0.02em;
+
+    color: #000000;
+
+
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+
+    margin-left: 74px;
+}
+
+.second__description .description {
+    margin-left: 74px;
+}
+
+.banner__btn {
+
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 42px;
+    letter-spacing: 0.02em;
+
+    padding: 26px 51px;
+    margin-top: 13px;
+    margin-left: 74px;
+
+    color: #FFFFFF;
+    background: #000000;
+    border-radius: 8.13811px;
+}
+
+
+.banner__span {
+    position: relative;
+    display: inline-block;
+
+}
+
+.banner__span span {
+    position: relative;
+}
+
+.banner__span::before {
+    content: "";
+    display: block;
+    position: absolute;
+    top: -12px;
+    bottom: -12px;
+    left: -20px;
+    right: -166px;
+    background-color: #fff;
+    transform: rotate(-2deg);
+    
+}

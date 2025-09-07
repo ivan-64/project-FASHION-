@@ -1,0 +1,13 @@
+.favourite {
+    margin-top: 190px;
+}
+
+.favourite__header {
+
+    margin-bottom: 104px;
+}
+
+.card__favourite {
+    display: flex;
+    justify-content: space-between;
+}

@@ -3,6 +3,8 @@ import Header from "./components/header/Header";
 import Promo from "./components/promo/Promo";
 import Brand from "./components/brand/Brand";
 import Arrivals from "./components/arrivals/Arrivals";
+import Banner from "./components/banner/Banner";
+import Favourite from "./components/favourite/Favourite";
 function App() {
   return (
     <>
@@ -10,6 +12,8 @@ function App() {
       <Promo />
       <Brand />
       <Arrivals />
+      <Banner />
+      <Favourite />
     </>
   );
 }
