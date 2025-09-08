@@ -1,6 +1,9 @@
 .wrapper__rectangle {
     display: flex;
     flex-direction: column;
+
+    width: 1920px;
+margin: 0 auto ;
     background-color: var(--yellow);
 }
 

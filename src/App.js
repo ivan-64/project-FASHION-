@@ -7,17 +7,21 @@ import Banner from "./components/banner/Banner";
 import Favourite from "./components/favourite/Favourite";
 import Vouchers from "./components/vouchers/Vouchers";
 import Rectangle from "./components/rectangle/Rectangle";
+import Footer from "./components/footer/Footer";
 function App() {
   return (
     <>
-      <Header />
-      <Promo />
-      <Brand />
-      <Arrivals />
-      <Banner />
-      <Favourite />
-      <Vouchers />
-      <Rectangle />
+      <div className="wrapper__one">
+        <Header />
+        <Promo />
+        <Brand />
+        <Arrivals />
+        <Banner />
+        <Favourite />
+        <Vouchers />
+        <Rectangle />
+        <Footer />
+      </div>
     </>
   );
 }

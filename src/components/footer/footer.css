@@ -1,0 +1,80 @@
+.footer {
+    background-color: #000;
+}
+
+.wrapper__social {
+    display: flex;
+    justify-content: space-between;
+}
+
+.social {
+    display: flex;
+    flex-direction: column;
+
+    width: 415px;
+    padding-bottom: 177px;
+}
+
+
+.title__footer {
+    /* FASHION */
+    padding-top: 125px;
+    margin-bottom: 32px;
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 60px;
+    letter-spacing: 0.03em;
+
+    color: #FFFFFF;
+}
+
+.desc__footer {
+    /* Complete your style with awesome clothes from us. */
+
+    height: 80px;
+    margin-bottom: 32px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 40px;
+    /* or 200% */
+    letter-spacing: 0.02em;
+
+    color: #8E8E8E;
+}
+
+.icon__footer {
+    display: flex;
+    width: 250px;
+    column-gap: 14px;
+}
+
+.list {
+    display: flex;
+    justify-content: space-between;
+    width: 850px;
+    /* height: 300px; */
+
+    padding-top: 125px;
+    padding-bottom: 149px;
+}
+
+.list li {
+    /* Contact us */
+    /* padding-bottom: 32px; */
+    left: 0%;
+    right: 68.22%;
+    top: 44.28%;
+    bottom: 45.39%;
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 50px;
+    /* or 200% */
+    letter-spacing: 0.02em;
+
+    color: #8E8E8E;
+}
