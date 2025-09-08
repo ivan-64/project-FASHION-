@@ -1,0 +1,78 @@
+.wrapper__rectangle {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--yellow);
+}
+
+.title__rectangle {
+    /* JOIN SHOPPING COMMUNITY TO GET MONTHLY PROMO */
+
+    width: 966px;
+    height: 124px;
+    left: 476px;
+    top: 5787px;
+
+    font-weight: 900;
+    font-size: 55px;
+    line-height: 70px;
+    /* or 127% */
+    text-align: center;
+    letter-spacing: 0.03em;
+    margin: 141px auto 37px;
+
+    color: #FFFFFF;
+}
+
+.description__rectangle {
+    /* Type your email down below and be young wild generation */
+    margin: 0 auto 49px;
+
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 35px;
+    /* or 109% */
+    letter-spacing: 0.03em;
+
+    color: #FFFCF8;
+}
+
+.input__button {
+    display: flex;
+    justify-content: space-between;
+    width: 574px;
+    padding: 10px;
+    margin: 0 auto;
+    margin-bottom: 156px;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.input__field {
+    /* Add your email here */
+
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 35px;
+    /* or 146% */
+    letter-spacing: 0.03em;
+
+    color: #767676;
+}
+
+.input__btn {
+    /* SEND */
+    /* Rectangle 62 */
+    padding: 17px 35px 15px 38px;
+    background: #000000;
+    border-radius: 8px;
+
+    font-weight: 500;
+    font-size: 33px;
+    line-height: 35px;
+    /* identical to box height, or 106% */
+    letter-spacing: 0.03em;
+    text-transform: capitalize;
+
+    color: #FFFFFF;
+    border-radius: 10px;
+}

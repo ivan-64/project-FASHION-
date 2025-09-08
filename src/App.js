@@ -5,6 +5,8 @@ import Brand from "./components/brand/Brand";
 import Arrivals from "./components/arrivals/Arrivals";
 import Banner from "./components/banner/Banner";
 import Favourite from "./components/favourite/Favourite";
+import Vouchers from "./components/vouchers/Vouchers";
+import Rectangle from "./components/rectangle/Rectangle";
 function App() {
   return (
     <>
@@ -14,6 +16,8 @@ function App() {
       <Arrivals />
       <Banner />
       <Favourite />
+      <Vouchers />
+      <Rectangle />
     </>
   );
 }

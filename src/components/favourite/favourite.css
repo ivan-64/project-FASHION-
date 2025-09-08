@@ -10,4 +10,5 @@
 .card__favourite {
     display: flex;
     justify-content: space-between;
+    column-gap: 35px;
 }
